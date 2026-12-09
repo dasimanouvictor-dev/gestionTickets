@@ -1,0 +1,17 @@
+name: gestion-tickets
+
+services:
+
+  db:
+    image: mariadb:13.0-rc
+    restart: always
+    environment:
+      MARIADB_ROOT_PASSWORD: root
+    ports:
+      - 3308:3306
+
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+      - 8082:8080
